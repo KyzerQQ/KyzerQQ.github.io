@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Buğra · AI Integration Engineer</title>
+  <meta name="description" content="AI integration engineer in Ankara, Turkey. LLM apps, RAG, AI security. Open to remote freelance and contract work.">
+  <meta property="og:title" content="Buğra · AI Integration Engineer">
+  <meta property="og:description" content="LLM apps, RAG and AI security. Open to remote freelance and contract work.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <nav class="wrap nav">
+      <a class="brand" href="#">KyzerQQ</a>
+      <div class="links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="eyebrow">AI integration engineer · Ankara, Turkey · remote</p>
+      <h1>I connect LLMs to real products,<br>and make them safe to run.</h1>
+      <p class="lead">
+        RAG services, vision-to-search pipelines and LLM security tooling, built with Python and
+        FastAPI, tested, and runnable without paid API keys. Open to remote freelance and contract work.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See projects</a>
+        <a class="btn" href="https://github.com/KyzerQQ">GitHub</a>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Projects</h2>
+      <div class="grid">
+
+        <article class="card">
+          <div class="tags"><span>RAG</span><span>FastAPI</span><span>Ollama</span></div>
+          <h3>RAG Document Q&amp;A Service</h3>
+          <p>Upload PDFs, ask questions, get answers that cite the exact passages they came from.
+             Runs locally with Ollama, says "I don't know" instead of guessing, and treats retrieved
+             text as untrusted to resist indirect prompt injection.</p>
+          <a class="more" href="https://github.com/KyzerQQ/rag-docqa-service">View on GitHub →</a>
+        </article>
+
+        <article class="card">
+          <div class="tags"><span>AI security</span><span>CLI</span><span>API</span></div>
+          <h3>Prompt Injection Scanner</h3>
+          <p>An explainable first-layer filter for prompt-injection and jailbreak attempts in user
+             input, documents and tool output. Every verdict shows the rules that fired, and
+             obfuscated attacks are normalised and scanned again.</p>
+          <a class="more" href="https://github.com/KyzerQQ/prompt-injection-scanner">View on GitHub →</a>
+        </article>
+
+        <article class="card">
+          <div class="tags"><span>Vision</span><span>Search</span><span>FastAPI</span></div>
+          <h3>Image to Product Search API</h3>
+          <p>Send a clothing photo, get what it is and where to buy something like it, ranked by
+             match. Pluggable vision and search providers, EXIF stripping, size limits, caching,
+             and an offline mock mode for tests.</p>
+          <a class="more" href="https://github.com/KyzerQQ/image-product-search-api">View on GitHub →</a>
+        </article>
+
+        <article class="card soon">
+          <div class="tags"><span>AI security</span><span>Gateway</span><span>In progress</span></div>
+          <h3>llm-guard-gateway</h3>
+          <p>A self-hosted security gateway between apps and LLM providers: one OpenAI-compatible
+             endpoint with API keys, rate limits and budgets, PII redaction, prompt-injection
+             screening, audit logs and cost tracking.</p>
+          <span class="more muted">Coming soon</span>
+        </article>
+
+        <article class="card soon">
+          <div class="tags"><span>Mobile</span><span>Case study</span><span>Gemini</span></div>
+          <h3>Looksc: photo-to-product fashion app</h3>
+          <p>React Native app that finds every clothing item in a photo, describes the chosen one
+             with Gemini and compares prices across Turkish shops. Keys stay server-side, with
+             daily limits, caching and a no-key demo mode.</p>
+          <span class="more muted">Case study coming soon</span>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="skills" class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h4>AI integration</h4>
+          <p>LLM APIs (OpenAI-compatible, Gemini), local models with Ollama, RAG and embeddings,
+             vision models, structured JSON output, fallbacks and caching</p>
+        </div>
+        <div>
+          <h4>AI security</h4>
+          <p>Prompt-injection defence, keeping keys server-side, rate limits and budgets,
+             input validation, row-level security, safe error handling</p>
+        </div>
+        <div>
+          <h4>Backend</h4>
+          <p>Python, FastAPI, Pydantic, pytest, Docker, GitHub Actions, Supabase / Postgres</p>
+        </div>
+        <div>
+          <h4>Apps</h4>
+          <p>React Native and Expo, web front ends, Unity</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="wrap about">
+      <h2>About</h2>
+      <p>
+        I started out in industrial automation, wiring and commissioning electrical panels, which
+        taught me to build things that keep working when nobody is watching. I studied web design
+        and coding, then moved into software and now focus on integrating AI into products: making
+        LLM features accurate, affordable and hard to abuse.
+      </p>
+      <p>
+        I work in English and Turkish, from Ankara (UTC+3), and I'm available for remote freelance
+        and contract projects.
+      </p>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Contact</h2>
+      <p>The quickest way to reach me is through GitHub.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/KyzerQQ">github.com/KyzerQQ</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>Plain HTML and CSS, hosted on GitHub Pages.</p>
+  </footer>
+</body>
+</html>
